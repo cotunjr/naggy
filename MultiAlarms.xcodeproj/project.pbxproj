@@ -1,0 +1,514 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12D73AE087C7B9C10651E30C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A73A6825F2AE286EBB51CF05 /* PrivacyInfo.xcprivacy */; };
+		267062DE5A9B1C3C71BB354C /* wood.caf in Resources */ = {isa = PBXBuildFile; fileRef = FC3A5CB620FE57371485B455 /* wood.caf */; };
+		27A9D6D95B61015BAF32D4F2 /* AlarmIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = F96744F574CC91442444336D /* AlarmIntents.swift */; };
+		298C6C90FF4D3645E0847B71 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F77EC2D271F78E46C1AEB118 /* Localizable.xcstrings */; };
+		2E5632B331D2FB7C432951C2 /* MultiAlarmsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4282680317A77211649B4538 /* MultiAlarmsApp.swift */; };
+		4BF608AB1610432BF363F02C /* SoundPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = C08877E993219B5627D12C1B /* SoundPicker.swift */; };
+		525BF528767D0736D6426660 /* silence.caf in Resources */ = {isa = PBXBuildFile; fileRef = D847674948366BA14327283B /* silence.caf */; };
+		65A9463ECA1A7B6D555C893E /* digital.caf in Resources */ = {isa = PBXBuildFile; fileRef = A7B8BD92A83DB235D0E8A4DD /* digital.caf */; };
+		6713A45E429DC22D90796618 /* SeriesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCA13A4BB1A7DF2AEDAA6B8C /* SeriesListView.swift */; };
+		6DB1188C565F97A1F1B45F93 /* SeriesEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7179282CA0143DEA610177C4 /* SeriesEditor.swift */; };
+		8AD0A6491F01B8027F56D8AE /* musicbox.caf in Resources */ = {isa = PBXBuildFile; fileRef = 7A868F8CAF4CB54FA3C5A4BB /* musicbox.caf */; };
+		9358DF14D23432CE58747A74 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1DF7FFD79E878896B0E7EB29 /* Assets.xcassets */; };
+		AC852EE34A3B4E986102C96B /* AlarmSeriesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C899C4A4BFEE388F186E4D06 /* AlarmSeriesTests.swift */; };
+		B6268003B644B35AF74FF70A /* AlarmSeries.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3511753E2B046DF4F5DB249 /* AlarmSeries.swift */; };
+		BDF3069EAF0E10757A88FB70 /* SoundLibraryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7DB91BA639D8D141EDD8126 /* SoundLibraryTests.swift */; };
+		BF36DB42E92708B0AB9174D1 /* AlarmStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7CE68BCB69305DEEBBBE403 /* AlarmStore.swift */; };
+		C2B1D177D0C5205F8D376178 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = E1A7D9077E5ACFB470FBD181 /* InfoPlist.xcstrings */; };
+		D3CE5205C5BDDFCF2D7B7C16 /* bell.caf in Resources */ = {isa = PBXBuildFile; fileRef = E1E4F7A5C213E03B4BC1F14B /* bell.caf */; };
+		F4A922BC63253B5C300B6FD7 /* SoundLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 454CDA879BD76C1739274BBA /* SoundLibrary.swift */; };
+		F5EEC7E6AEDF6A1365560023 /* sunrise.caf in Resources */ = {isa = PBXBuildFile; fileRef = 4C710C8A1B89D1BB0BB5DFBE /* sunrise.caf */; };
+		FA681B4BD5611940C631441B /* siren.caf in Resources */ = {isa = PBXBuildFile; fileRef = C414E7A0346BF4CB321E41A0 /* siren.caf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5B6C963E03E3C2B205AB36CA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 75D741D840B1BD16714B3EAA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1310F96E236743942BECF293;
+			remoteInfo = MultiAlarms;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1A97226FF9AC08580C0EBFA4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1DF7FFD79E878896B0E7EB29 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3E8262422B994F03DD536EE7 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		4282680317A77211649B4538 /* MultiAlarmsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MultiAlarmsApp.swift; sourceTree = "<group>"; };
+		454CDA879BD76C1739274BBA /* SoundLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundLibrary.swift; sourceTree = "<group>"; };
+		4C710C8A1B89D1BB0BB5DFBE /* sunrise.caf */ = {isa = PBXFileReference; path = sunrise.caf; sourceTree = "<group>"; };
+		549172DE0305D86362367898 /* MultiAlarmsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MultiAlarmsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7179282CA0143DEA610177C4 /* SeriesEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesEditor.swift; sourceTree = "<group>"; };
+		78AFDD9D7FB345FB3C69C2F7 /* MultiAlarms.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MultiAlarms.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A868F8CAF4CB54FA3C5A4BB /* musicbox.caf */ = {isa = PBXFileReference; path = musicbox.caf; sourceTree = "<group>"; };
+		A73A6825F2AE286EBB51CF05 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A7B8BD92A83DB235D0E8A4DD /* digital.caf */ = {isa = PBXFileReference; path = digital.caf; sourceTree = "<group>"; };
+		A7CE68BCB69305DEEBBBE403 /* AlarmStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmStore.swift; sourceTree = "<group>"; };
+		B7DB91BA639D8D141EDD8126 /* SoundLibraryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundLibraryTests.swift; sourceTree = "<group>"; };
+		C08877E993219B5627D12C1B /* SoundPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPicker.swift; sourceTree = "<group>"; };
+		C414E7A0346BF4CB321E41A0 /* siren.caf */ = {isa = PBXFileReference; path = siren.caf; sourceTree = "<group>"; };
+		C899C4A4BFEE388F186E4D06 /* AlarmSeriesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSeriesTests.swift; sourceTree = "<group>"; };
+		D3511753E2B046DF4F5DB249 /* AlarmSeries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSeries.swift; sourceTree = "<group>"; };
+		D847674948366BA14327283B /* silence.caf */ = {isa = PBXFileReference; path = silence.caf; sourceTree = "<group>"; };
+		E1A7D9077E5ACFB470FBD181 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		E1E4F7A5C213E03B4BC1F14B /* bell.caf */ = {isa = PBXFileReference; path = bell.caf; sourceTree = "<group>"; };
+		F77EC2D271F78E46C1AEB118 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		F96744F574CC91442444336D /* AlarmIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmIntents.swift; sourceTree = "<group>"; };
+		FC3A5CB620FE57371485B455 /* wood.caf */ = {isa = PBXFileReference; path = wood.caf; sourceTree = "<group>"; };
+		FCA13A4BB1A7DF2AEDAA6B8C /* SeriesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeriesListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		075FC10CE7CBB13AD5F00B99 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				78AFDD9D7FB345FB3C69C2F7 /* MultiAlarms.app */,
+				549172DE0305D86362367898 /* MultiAlarmsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0904B95E34D97614D0D86F78 = {
+			isa = PBXGroup;
+			children = (
+				510152E550CEF5A6430871C3 /* App */,
+				AC673C3659D0C37153D46469 /* multialarms */,
+				8BB41157BC63A533746A21D8 /* Tests */,
+				075FC10CE7CBB13AD5F00B99 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		510152E550CEF5A6430871C3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F96744F574CC91442444336D /* AlarmIntents.swift */,
+				D3511753E2B046DF4F5DB249 /* AlarmSeries.swift */,
+				A7CE68BCB69305DEEBBBE403 /* AlarmStore.swift */,
+				1DF7FFD79E878896B0E7EB29 /* Assets.xcassets */,
+				1A97226FF9AC08580C0EBFA4 /* Info.plist */,
+				E1A7D9077E5ACFB470FBD181 /* InfoPlist.xcstrings */,
+				F77EC2D271F78E46C1AEB118 /* Localizable.xcstrings */,
+				4282680317A77211649B4538 /* MultiAlarmsApp.swift */,
+				A73A6825F2AE286EBB51CF05 /* PrivacyInfo.xcprivacy */,
+				7179282CA0143DEA610177C4 /* SeriesEditor.swift */,
+				FCA13A4BB1A7DF2AEDAA6B8C /* SeriesListView.swift */,
+				454CDA879BD76C1739274BBA /* SoundLibrary.swift */,
+				C08877E993219B5627D12C1B /* SoundPicker.swift */,
+				EA6A0262B3555E5FC5BADFA0 /* Sounds */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8BB41157BC63A533746A21D8 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C899C4A4BFEE388F186E4D06 /* AlarmSeriesTests.swift */,
+				B7DB91BA639D8D141EDD8126 /* SoundLibraryTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		AC673C3659D0C37153D46469 /* multialarms */ = {
+			isa = PBXGroup;
+			children = (
+				3E8262422B994F03DD536EE7 /* Signing.xcconfig */,
+			);
+			name = multialarms;
+			path = .;
+			sourceTree = "<group>";
+		};
+		EA6A0262B3555E5FC5BADFA0 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				E1E4F7A5C213E03B4BC1F14B /* bell.caf */,
+				A7B8BD92A83DB235D0E8A4DD /* digital.caf */,
+				7A868F8CAF4CB54FA3C5A4BB /* musicbox.caf */,
+				D847674948366BA14327283B /* silence.caf */,
+				C414E7A0346BF4CB321E41A0 /* siren.caf */,
+				4C710C8A1B89D1BB0BB5DFBE /* sunrise.caf */,
+				FC3A5CB620FE57371485B455 /* wood.caf */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1310F96E236743942BECF293 /* MultiAlarms */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B08321BB670505E4C1DF3757 /* Build configuration list for PBXNativeTarget "MultiAlarms" */;
+			buildPhases = (
+				B639AC470F03A6E56DB6BD86 /* Sources */,
+				BDD37D7289EA5ECE6424BA15 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MultiAlarms;
+			packageProductDependencies = (
+			);
+			productName = MultiAlarms;
+			productReference = 78AFDD9D7FB345FB3C69C2F7 /* MultiAlarms.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A2EC4CAC30B33DE20E37304E /* MultiAlarmsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C616C9D322F9C37CBEED945A /* Build configuration list for PBXNativeTarget "MultiAlarmsTests" */;
+			buildPhases = (
+				1B59D31A4D329D3CC76044BE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8AC266B741B256FE73D32983 /* PBXTargetDependency */,
+			);
+			name = MultiAlarmsTests;
+			packageProductDependencies = (
+			);
+			productName = MultiAlarmsTests;
+			productReference = 549172DE0305D86362367898 /* MultiAlarmsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		75D741D840B1BD16714B3EAA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1310F96E236743942BECF293 = {
+						ProvisioningStyle = Automatic;
+					};
+					A2EC4CAC30B33DE20E37304E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = CE9300996598AAF803B5FE2D /* Build configuration list for PBXProject "MultiAlarms" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				de,
+				en,
+				es,
+				fr,
+				it,
+				ja,
+				ko,
+				"pt-BR",
+				ru,
+				tr,
+				"zh-Hans",
+			);
+			mainGroup = 0904B95E34D97614D0D86F78;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 075FC10CE7CBB13AD5F00B99 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1310F96E236743942BECF293 /* MultiAlarms */,
+				A2EC4CAC30B33DE20E37304E /* MultiAlarmsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BDD37D7289EA5ECE6424BA15 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9358DF14D23432CE58747A74 /* Assets.xcassets in Resources */,
+				C2B1D177D0C5205F8D376178 /* InfoPlist.xcstrings in Resources */,
+				298C6C90FF4D3645E0847B71 /* Localizable.xcstrings in Resources */,
+				12D73AE087C7B9C10651E30C /* PrivacyInfo.xcprivacy in Resources */,
+				D3CE5205C5BDDFCF2D7B7C16 /* bell.caf in Resources */,
+				65A9463ECA1A7B6D555C893E /* digital.caf in Resources */,
+				8AD0A6491F01B8027F56D8AE /* musicbox.caf in Resources */,
+				525BF528767D0736D6426660 /* silence.caf in Resources */,
+				FA681B4BD5611940C631441B /* siren.caf in Resources */,
+				F5EEC7E6AEDF6A1365560023 /* sunrise.caf in Resources */,
+				267062DE5A9B1C3C71BB354C /* wood.caf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1B59D31A4D329D3CC76044BE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC852EE34A3B4E986102C96B /* AlarmSeriesTests.swift in Sources */,
+				BDF3069EAF0E10757A88FB70 /* SoundLibraryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B639AC470F03A6E56DB6BD86 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27A9D6D95B61015BAF32D4F2 /* AlarmIntents.swift in Sources */,
+				B6268003B644B35AF74FF70A /* AlarmSeries.swift in Sources */,
+				BF36DB42E92708B0AB9174D1 /* AlarmStore.swift in Sources */,
+				2E5632B331D2FB7C432951C2 /* MultiAlarmsApp.swift in Sources */,
+				6DB1188C565F97A1F1B45F93 /* SeriesEditor.swift in Sources */,
+				6713A45E429DC22D90796618 /* SeriesListView.swift in Sources */,
+				F4A922BC63253B5C300B6FD7 /* SoundLibrary.swift in Sources */,
+				4BF608AB1610432BF363F02C /* SoundPicker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8AC266B741B256FE73D32983 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1310F96E236743942BECF293 /* MultiAlarms */;
+			targetProxy = 5B6C963E03E3C2B205AB36CA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6FEBB1F9FD517B9D2EF3EC30 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cotunjr.MultiAlarmsTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiAlarms.app/MultiAlarms";
+			};
+			name = Release;
+		};
+		8A35175AB517599595187D96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cotunjr.MultiAlarmsTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MultiAlarms.app/MultiAlarms";
+			};
+			name = Debug;
+		};
+		9E6D839F5EB5ACEBF7C41628 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3E8262422B994F03DD536EE7 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		B4920653509F357A2371F970 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cotunjr.naggy;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BC1CEB5BFC430848FF206A71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3E8262422B994F03DD536EE7 /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FFC8F5B23B3D35035DE44306 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.cotunjr.naggy;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B08321BB670505E4C1DF3757 /* Build configuration list for PBXNativeTarget "MultiAlarms" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4920653509F357A2371F970 /* Debug */,
+				FFC8F5B23B3D35035DE44306 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C616C9D322F9C37CBEED945A /* Build configuration list for PBXNativeTarget "MultiAlarmsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A35175AB517599595187D96 /* Debug */,
+				6FEBB1F9FD517B9D2EF3EC30 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CE9300996598AAF803B5FE2D /* Build configuration list for PBXProject "MultiAlarms" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC1CEB5BFC430848FF206A71 /* Debug */,
+				9E6D839F5EB5ACEBF7C41628 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 75D741D840B1BD16714B3EAA /* Project object */;
+}

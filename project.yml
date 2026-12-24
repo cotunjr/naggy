@@ -1,0 +1,51 @@
+name: MultiAlarms
+options:
+  bundleIdPrefix: com.cotunjr
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "26.1"
+configFiles:
+  Debug: Signing.xcconfig
+  Release: Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  MultiAlarms:
+    type: application
+    platform: iOS
+    sources: [App]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Naggy
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSAlarmKitUsageDescription: Lets your alarm series ring in silent mode and while a Focus is on.
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cotunjr.naggy
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+  MultiAlarmsTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Tests]
+    dependencies:
+      - target: MultiAlarms
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  MultiAlarms:
+    build:
+      targets:
+        MultiAlarms: all
+    test:
+      targets: [MultiAlarmsTests]

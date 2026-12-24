@@ -1,0 +1,2 @@
+// Put your own team in Local.xcconfig (not in git): DEVELOPMENT_TEAM = XXXXXXXXXX
+#include? "Local.xcconfig"
